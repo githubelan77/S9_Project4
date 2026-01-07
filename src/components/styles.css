@@ -1,0 +1,8 @@
+*{
+    background-color: aqua;
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}

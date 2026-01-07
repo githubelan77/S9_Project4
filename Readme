@@ -1,0 +1,17 @@
+1) Generate a project
+2) Create a folder components under /src folder
+3) In components create 2 files 
+   Home.jsx
+   About.jsx
+   Master.jsx
+   styles.css
+
+4) In App.jsx add list of routes all over the projects
+5) Set Master.jsx as root or first page for the project
+In addition to that, pass some values to the link
+ex: 
+ <Link to="/home" state={{ name: "React Student", year: 2026 }}>     Home       </Link>
+
+6) Define all remaining pages Home,About,etc
+7) Run the project
+
